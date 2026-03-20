@@ -1,0 +1,19 @@
+.env
+.env*
+
+node_modules/
+
+# Prisma generated client
+src/generated/
+
+# REST Client plugin for testing
+test.http
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
